@@ -4,6 +4,11 @@ An internal assistant that answers from private company documents first, falls b
 
 **Stack:** LangGraph · FastAPI · Pinecone · HuggingFace `all-MiniLM-L6-v2` (384-dim) · Groq or OpenAI · Tavily · SQLite audit · vanilla HTML/CSS/JS · Docker
 
+## 🎥 Project Demo
+
+Watch the Agentic RAG Copilot in action:https://drive.google.com/file/d/1Djh43mVQEi07g1iiizq2nW22E9TMjcqH/view?usp=sharing&t=27.255
+
+
 ## Flow
 
 ```
